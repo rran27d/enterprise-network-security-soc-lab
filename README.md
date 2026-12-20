@@ -79,14 +79,22 @@ The project focuses on network segmentation, firewall enforcement, intrusion det
 | HTTPS certificate validation | Passed |
 | Splunk backup integrity verification | Passed |
 
+## SOC Monitoring Dashboard
+
+![Enterprise Security Monitoring Dashboard](04-SIEM-and-Dashboard/04-Enterprise-Security-Monitoring-Dashboard..png)
+
+[View Dashboard PDF](04-SIEM-and-Dashboard/04-Enterprise-Security-Monitoring-Dashboard..pdf)
+
 ## Project Documentation
 
-- 01 - Network Architecture
-- 02 - Firewall and Segmentation
-- 03 - IDS/IPS
-- 04 - SIEM and Dashboard
-- 05 - Security Hardening
-- 06 - Backup and Recovery
+| Section | Documentation |
+|---|---|
+| 01 | [Network Architecture](01-Network-Architecture/) |
+| 02 | [Firewall and Segmentation](02-Firewall-and-Segmentation/) |
+| 03 | [IDS/IPS](03-IDS-IPS/) |
+| 04 | [SIEM and Dashboard](04-SIEM-and-Dashboard/) |
+| 05 | [Security Hardening](05-Security-Hardening/) |
+| 06 | [Backup and Recovery](06-Backup-and-Recovery/) |
 
 ## Skills Demonstrated
 
